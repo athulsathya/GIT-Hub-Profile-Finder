@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Profile Finder</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+    <div class="container py-5">
+
+        <!-- Title -->
+        <div class="row justify-content-center">
+            <div class="col-md-6 text-center">
+                <h1 class="fw-bold mb-4">GitHub Profile Finder</h1>
+            </div>
+        </div>
+
+        <!-- Form -->
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+
+                <form id="userform" class="card p-4 shadow-sm">
+
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">
+                            Enter your GitHub Username
+                        </label>
+
+                        <input type="text" class="form-control" id="username" placeholder="eg: octocat" required>
+                    </div>
+
+                    <button type="submit" class="btn btn-dark w-100">
+                        Fetch User
+                    </button>
+
+                </form>
+
+            </div>
+        </div>
+
+        <!-- User Card -->
+        <div class="row justify-content-center mt-4">
+            <div class="col-md-6">
+
+                <div class="card shadow" id="usercard">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="card-title fw-bold" id="name"></h5>
+
+                        <p class="card-text text-muted" id="bio"></p>
+
+                        <a href="" target="_blank" class="btn btn-outline-dark" id="profilelink">
+                            Visit Profile
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Timer -->
+        <div class="row justify-content-center mt-4">
+            <div class="col-md-6">
+
+                <div class="alert alert-info text-center shadow-sm" id="timer"></div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+<script src="./script.js"></script>
+</body>
+
+</html>
